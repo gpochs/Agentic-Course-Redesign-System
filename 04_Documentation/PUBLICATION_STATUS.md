@@ -4,7 +4,9 @@
 
 Version 0.3.5 was released on GitHub on 27 November 2026. It corrects the final message after the teacher chooses to finish. All eight public downloads matched the release checksums. [GitHub release 0.3.5](https://github.com/gpochs/Agentic-Course-Redesign-System/releases/tag/v0.3.5)
 
-On 27 November 2026, the publisher withdrew the pending 0.3.4 review and submitted 0.3.5. All six automated checks passed. The publisher dashboard showed **0.3.5 in review** and estimated completion on **29 November 2026**. The directory still showed **0.2.5** as published when the publisher checked. [Publisher dashboard (sign-in required)](https://platform.openai.com/plugins/manage/plugins_6a88cdd968088191b7a22c9e92cbb5ba?version=pluginrel_49163ae5636481919a7a113beb5eca80) · [Public directory listing](https://chatgpt.com/plugins/plugins_6a88cdd968088191b7a22c9e92cbb5ba) · [0.3.5 validation](../05_Validation/VALIDATION_REPORT_v0.3.5.md)
+On 28 November 2026, the OpenAI publisher dashboard showed **0.3.5 published and listed publicly**. All six automated checks passed, with no findings for metadata or skills. The ChatGPT web listing independently displayed version **0.3.5**, six skills and an **Install plugin** button. [Publisher dashboard (sign-in required)](https://platform.openai.com/plugins/manage/plugins_6a88cdd968088191b7a22c9e92cbb5ba?version=pluginrel_49163ae5636481919a7a113beb5eca80) · [Public directory listing](https://chatgpt.com/plugins/plugins_6a88cdd968088191b7a22c9e92cbb5ba)
+
+The publisher submitted 0.3.5 on 27 November after withdrawing the pending 0.3.4 review. The public directory showed 0.2.5 while the new version was under review. [0.3.5 validation](../05_Validation/VALIDATION_REPORT_v0.3.5.md)
 
 ## Version 0.3.4
 
